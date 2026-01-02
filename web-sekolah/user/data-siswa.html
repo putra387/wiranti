@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Data Siswa Publik | SMA Harapan</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script defer src="assets/js/app.js"></script>
+  </head>
+  <body class="require-auth">
+    <header class="hero" style="padding-bottom: 48px">
+      <div class="container">
+        <nav class="nav">
+          <a class="nav__logo" href="index.html">SMA Harapan</a>
+          <ul class="nav__menu">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li><a class="active" href="data-siswa.html">Data Siswa</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+          </ul>
+          <div class="nav__actions">
+            <span class="nav__student" id="studentNameDisplay"></span>
+            <button class="logout-btn" id="logoutBtn">Keluar</button>
+          </div>
+        </nav>
+        <div class="hero__content">
+          <div>
+            <h1 class="hero__title">Data Siswa Publik</h1>
+            <p class="hero__subtitle">
+              Ringkasan informasi siswa berprestasi dan data akademik yang dapat diakses publik. Data lengkap tersedia
+              melalui portal admin.
+            </p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="section container">
+      <div class="section__header">
+        <h2 class="section__title">Daftar Siswa Berprestasi</h2>
+        <p class="section__subtitle">
+          Gunakan pencarian untuk menemukan siswa berdasarkan nama atau tingkat kelas.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="filter-group">
+          <input type="search" id="searchStudent" placeholder="Cari nama siswa" />
+          <select id="kelasFilter">
+            <option value="">Semua Kelas</option>
+            <option value="X IPA">X IPA</option>
+            <option value="X IPS">X IPS</option>
+            <option value="XI IPA">XI IPA</option>
+            <option value="XI IPS">XI IPS</option>
+            <option value="XII IPA">XII IPA</option>
+            <option value="XII IPS">XII IPS</option>
+          </select>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Nama</th>
+                <th>Kelas</th>
+                <th>Program</th>
+                <th>Prestasi</th>
+                <th>Nilai</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-nama="nadin ramadhani" data-kelas="X IPA">
+                <td>Nadin Ramadhani</td>
+                <td>X IPA 2</td>
+                <td>Matematika</td>
+                <td>Olimpiade Sains Nasional</td>
+                <td>92,4</td>
+              </tr>
+              <tr data-nama="alvaro pradipta" data-kelas="XI IPS">
+                <td>Alvaro Pradipta</td>
+                <td>XI IPS 1</td>
+                <td>Akuntansi</td>
+                <td>Juara 1 LKS Akuntansi</td>
+                <td>89,1</td>
+              </tr>
+              <tr data-nama="maureen nathania" data-kelas="XII IPA">
+                <td>Maureen Nathania</td>
+                <td>XII IPA 1</td>
+                <td>Biologi</td>
+                <td>Medalis Biologi Provinsi</td>
+                <td>87,2</td>
+              </tr>
+              <tr data-nama="javier putra" data-kelas="X IPS">
+                <td>Javier Putra</td>
+                <td>X IPS 3</td>
+                <td>Sosiologi</td>
+                <td>Duta Pelajar Kota</td>
+                <td>90,5</td>
+              </tr>
+              <tr data-nama="caitlyn aurora" data-kelas="XII IPS">
+                <td>Caitlyn Aurora</td>
+                <td>XII IPS 2</td>
+                <td>Bahasa</td>
+                <td>Beasiswa Pertukaran Pelajar</td>
+                <td>93,8</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section__header">
+        <h2 class="section__title">Metodologi Publikasi Data</h2>
+        <p class="section__subtitle">Data yang ditampilkan telah melalui proses anonimisasi informasi sensitif.</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>Filter Prestasi</h3>
+          <p style="margin-top: 8px">Hanya siswa dengan prestasi tingkat kota hingga nasional ditampilkan.</p>
+        </article>
+        <article class="card">
+          <h3>Update Semester</h3>
+          <p style="margin-top: 8px">Data diperbarui setiap akhir semester oleh tim akademik.</p>
+        </article>
+        <article class="card">
+          <h3>Perlindungan Data</h3>
+          <p style="margin-top: 8px">Kontak dan alamat siswa tidak dipublikasikan.</p>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <p>© 2026 SMA Harapan. Seluruh hak cipta dilindungi.</p>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
+

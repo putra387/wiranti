@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profil Sekolah | SMA Harapan</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body class="require-auth">
+    <header class="hero" style="padding-bottom: 48px">
+      <div class="container">
+        <nav class="nav">
+          <a class="nav__logo" href="index.html">SMA Harapan</a>
+          <ul class="nav__menu">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a class="active" href="profil.html">Profil</a></li>
+            <li><a href="data-siswa.html">Data Siswa</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+          </ul>
+          <div class="nav__actions">
+            <span class="nav__student" id="studentNameDisplay"></span>
+            <button class="logout-btn" id="logoutBtn">Keluar</button>
+          </div>
+        </nav>
+        <div class="hero__content">
+          <div>
+            <h1 class="hero__title">Profil SMA Harapan</h1>
+            <p class="hero__subtitle">
+              Sekolah menengah atas berbasis riset terapan dengan fokus pada karakter dan kompetensi abad 21.
+            </p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="section container">
+      <div class="section__header">
+        <h2 class="section__title">Visi & Misi</h2>
+        <p class="section__subtitle">Menjadi sekolah unggulan di tingkat nasional dengan lulusan berdaya saing global.</p>
+      </div>
+      <div class="grid" style="gap: 32px">
+        <article class="card">
+          <h3>Visi</h3>
+          <p style="margin-top: 12px">
+            “Mewujudkan generasi berintegritas tinggi, kreatif, dan berjiwa kebangsaan melalui pembelajaran adaptif dan
+            kolaboratif.”
+          </p>
+        </article>
+        <article class="card">
+          <h3>Misi</h3>
+          <ul style="margin-top: 12px; color: var(--muted); line-height: 1.6; padding-left: 20px">
+            <li>Menerapkan pembelajaran berbasis proyek dan riset.</li>
+            <li>Mengintegrasikan teknologi digital di setiap mata pelajaran.</li>
+            <li>Membangun budaya literasi, numerasi, dan kepedulian sosial.</li>
+            <li>Menjalin kemitraan dengan perguruan tinggi dan industri.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section__header">
+        <h2 class="section__title">Fasilitas Unggulan</h2>
+        <p class="section__subtitle">Mendukung eksplorasi bakat dan riset siswa.</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="features__icon">🧪</div>
+          <h3>Laboratorium Terpadu</h3>
+          <p>Lab fisika, kimia, biologi, dan komputer berstandar industri.</p>
+        </article>
+        <article class="card">
+          <div class="features__icon">🏟️</div>
+          <h3>Kompleks Olahraga</h3>
+          <p>Indoor hall, lapangan atletik, kolam renang, dan gym.</p>
+        </article>
+        <article class="card">
+          <div class="features__icon">📚</div>
+          <h3>Perpustakaan Digital</h3>
+          <p>Akses 6.000 koleksi digital dan ruang diskusi kreatif.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section__header">
+        <h2 class="section__title">Ekosistem Pembelajaran</h2>
+        <p class="section__subtitle">Program yang dirancang untuk mendukung kemandirian siswa.</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>House System</h3>
+          <p style="margin-top: 8px">Membangun karakter, kepemimpinan, dan rasa memiliki.</p>
+        </article>
+        <article class="card">
+          <h3>Program Internship</h3>
+          <p style="margin-top: 8px">Kemitraan dengan startup teknologi dan BUMN.</p>
+        </article>
+        <article class="card">
+          <h3>Career Coaching</h3>
+          <p style="margin-top: 8px">Pendampingan jalur kuliah dan beasiswa internasional.</p>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <p>© 2026 SMA Harapan. Seluruh hak cipta dilindungi.</p>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
+
